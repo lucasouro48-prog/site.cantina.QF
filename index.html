@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cantina Sabor & Co — Bem-vindo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topnav">
+    <div class="brand">
+      <img src="https://th.bing.com/th/id/R.b8d66e1e635c617aad3ced3cf6311174?rik=kLyDh%2fg5yUq3Gg&riu=http%3a%2f%2f3.bp.blogspot.com%2f-iMjHHj51-RQ%2fTVp2NFyGCXI%2fAAAAAAAAAIM%2fDFp5gB4Mbd0%2fw1200-h630-p-k-no-nu%2flogo_cantina.jpg&ehk=kLsI50E5Lac9bAY6FGtRS%2fL0TzBPaZrpJSolqlIZcMI%3d&risl=&pid=ImgRaw&r=0" alt="Logo Cantina" class="logo">
+      <span class="brand-name">Cantina Sabor & Amor</span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Início</a>
+      <a href="salgados.html">Salgados</a>
+      <a href="bebidas.html">Bebidas</a>
+      <button id="cart-btn" class="cart-btn">Carrinho (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Sabores que lembram casa.</h1>
+        <p>Na Cantina Sabor & Co você encontra salgados quentinhos e bebidas frescas — do jeitinho que a gente gosta.</p>
+        <div class="hero-actions">
+          <a href="salgados.html" class="btn">Ver Salgados</a>
+          <a href="bebidas.html" class="btn btn-outline">Ver Bebidas</a>
+        </div>
+      </div>
+      <div class="hero-images">
+        <img src="https://th.bing.com/th/id/R.ec3f16ad6c5c251ec60771c02add97ff?rik=YWmkdd3%2bN2ykbQ&pid=ImgRaw&r=0" alt="Salgados variados" class="hero-img">
+        <img src="https://barbearia.org/wp-content/uploads/2023/07/Fotos-guarana-gelada-refrescante-limao-hortela.webp" alt="Bebidas" class="hero-img">
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>Por que escolher nossa cantina?</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Receitas caseiras</h3>
+          <p>Preparadas diariamente com ingredientes selecionados.</p>
+        </div>
+        <div class="feature">
+          <h3>Atendimento rápido</h3>
+          <p>Perfeito para o lanche ou pausa do trabalho.</p>
+        </div>
+        <div class="feature">
+          <h3>Opções para todos</h3>
+          <p>Salgados tradicionais, veganos (sob encomenda) e bebidas à escolha.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="hours-contact">
+      <div>
+        <h3>Horário</h3>
+        <p>Seg — Sex: 07:30 — 19:00<br>Sáb: 08:00 — 14:00</p>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <p>WhatsApp: (84) 991694313 x<br>Endereço: Natal/RN Zona Norte — Centro</p>
+      </div>
+    </section>
+  </main>
+
+  
+  <div id="cart-modal" class="cart-modal hidden" aria-hidden="true">
+    <div class="cart-panel">
+      <button id="close-cart" class="close-cart">✕</button>
+      <h2>Seu Carrinho</h2>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">Total: R$ <span id="cart-total">0.00</span></div>
+        <button id="checkout-btn" class="btn">Finalizar (simulação)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

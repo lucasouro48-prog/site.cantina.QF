@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Salgados — Cantina Sabor & Co</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topnav">
+    <div class="brand">
+      <img src="https://th.bing.com/th/id/R.b8d66e1e635c617aad3ced3cf6311174?rik=kLyDh%2fg5yUq3Gg&riu=http%3a%2f%2f3.bp.blogspot.com%2f-iMjHHj51-RQ%2fTVp2NFyGCXI%2fAAAAAAAAAIM%2fDFp5gB4Mbd0%2fw1200-h630-p-k-no-nu%2flogo_cantina.jpg&ehk=kLsI50E5Lac9bAY6FGtRS%2fL0TzBPaZrpJSolqlIZcMI%3d&risl=&pid=ImgRaw&r=0" alt="Logo Cantina" class="logo">
+      <span class="brand-name">Cantina Sabor & Amor</span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="salgados.html" class="active">Salgados</a>
+      <a href="bebidas.html">Bebidas</a>
+      <button id="cart-btn-2" class="cart-btn">Carrinho (<span id="cart-count-2">0</span>)</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Salgados</h1>
+    <p>Escolha seus favoritos e adicione ao carrinho.</p>
+
+    <section class="grid">
+      
+      <article class="card">
+        <img src="https://bing.com/th?id=OSK.86d98181d3e30707966705b131ce67fa" alt="Coxinha">
+        <h3>Coxinha</h3>
+        <p>Indiscutivelmente o salgado mais famoso: massa de batata/mandioca recheada com frango.</p>
+        <div class="card-actions">
+          <div class="price">R$ 5,50</div>
+          <button class="btn add-cart" data-id="coxinha" data-name="Coxinha" data-price="5.50">Adicionar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.yHgJcxYjnQCegZNd7oZo2AHaEK?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pastel">
+        <h3>Pastel</h3>
+        <p>Frito, recheios variados: carne, queijo, pizza ou frango com catupiry.</p>
+        <div class="card-actions">
+          <div class="price">R$ 6,00</div>
+          <button class="btn add-cart" data-id="pastel" data-name="Pastel" data-price="6.00">Adicionar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://th.bing.com/th/id/R.329b3912f64bd9209b8e3e4382e34fee?rik=a8wvPt2qNtO6AA&pid=ImgRaw&r=0" alt="Pão de Queijo">
+        <h3>Pão de Queijo</h3>
+        <p>Clássico mineiro: polvilho e queijo, assado e macio.</p>
+        <div class="card-actions">
+          <div class="price">R$ 3,50</div>
+          <button class="btn add-cart" data-id="pao-de-queijo" data-name="Pão de Queijo" data-price="3.50">Adicionar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.SThWSpki5JdC6EuA6ou-swHaE8?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bolinha de Queijo">
+        <h3>Bolinha de Queijo</h3>
+        <p>Bolinhas cremosa recheadas com queijo, empanadas e fritas.</p>
+        <div class="card-actions">
+          <div class="price">R$ 4,00</div>
+          <button class="btn add-cart" data-id="bolinha-de-queijo" data-name="Bolinha de Queijo" data-price="4.00">Adicionar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://tse1.explicit.bing.net/th/id/OIP.GPzPrmWeGuNpmswll_5SkgHaE8?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Quibe">
+        <h3>Quibe</h3>
+        <p>Salgado de origem árabe: massa de trigo para quibe e carne moída, temperado e frito.</p>
+        <div class="card-actions">
+          <div class="price">R$ 5,00</div>
+          <button class="btn add-cart" data-id="quibe" data-name="Quibe" data-price="5.00">Adicionar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.Hj2ML6U-09s5LURK_g8V_wHaFD?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Empada">
+        <h3>Empada</h3>
+        <p>Massa amanteigada, recheios: frango, palmito ou camarão.</p>
+        <div class="card-actions">
+          <div class="price">R$ 7,00</div>
+          <button class="btn add-cart" data-id="empada" data-name="Empada" data-price="7.00">Adicionar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://www.emporiumpax.com.br/wp-content/uploads/2022/04/receita-de-enroladinho-de-salsicha-facil.jpg" alt="Enroladinho de Salsicha">
+        <h3>Enroladinho de Salsicha</h3>
+        <p>Salsicha enrolada em massa — frito ou assado, favorito das crianças.</p>
+        <div class="card-actions">
+          <div class="price">R$ 4,50</div>
+          <button class="btn add-cart" data-id="enroladinho" data-name="Enroladinho de Salsicha" data-price="4.50">Adicionar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.5lnwsAsU87vyBqH8hER9awHaE8?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Esfirra">
+        <h3>Esfirra</h3>
+        <p>Massa macia, aberta ou fechada, recheios como carne, queijo ou calabresa.</p>
+        <div class="card-actions">
+          <div class="price">R$ 6,50</div>
+          <button class="btn add-cart" data-id="esfirra" data-name="Esfirra" data-price="6.50">Adicionar</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://th.bing.com/th/id/R.dc7cc2a57ad94ac3096dbbaafaf246fd?rik=j8LQ3GW2OkpLRw&pid=ImgRaw&r=0" alt="Joelho/Italiano">
+        <h3>Joelho (Italiano/Bauruzinho)</h3>
+        <p>Assado, recheado com presunto, queijo e molho de tomate.</p>
+        <div class="card-actions">
+          <div class="price">R$ 8,00</div>
+          <button class="btn add-cart" data-id="joelho" data-name="Joelho (Italiano)" data-price="8.00">Adicionar</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  
+  <div id="cart-modal" class="cart-modal hidden" aria-hidden="true">
+    <div class="cart-panel">
+      <button id="close-cart" class="close-cart">✕</button>
+      <h2>Seu Carrinho</h2>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">Total: R$ <span id="cart-total">0.00</span></div>
+        <button id="checkout-btn" class="btn">Finalizar (simulação)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
